@@ -1,0 +1,33 @@
+```
+└── 📁propwyse
+    └── 📁public
+        ├── file.svg
+        ├── globe.svg
+        ├── next.svg
+        ├── vercel.svg
+        ├── window.svg
+    └── 📁src
+        └── 📁app
+            └── 📁users
+                └── 📁create
+                    ├── page.tsx
+                ├── page.tsx
+            ├── favicon.ico
+            ├── globals.css
+            ├── layout.tsx
+            ├── page.tsx
+        └── 📁lib
+            ├── api.ts
+    ├── .gitignore
+    ├── docker-compose.yml
+    ├── Dockerfile
+    ├── eslint.config.mjs
+    ├── next-env.d.ts
+    ├── next.config.ts
+    ├── openapi.yaml
+    ├── package-lock.json
+    ├── package.json
+    ├── postcss.config.mjs
+    ├── README.md
+    └── tsconfig.json
+```
