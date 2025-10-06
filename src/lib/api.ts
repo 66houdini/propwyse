@@ -1,9 +1,15 @@
 import axios from "axios";
+
 export interface User {
   id: string;
   name: string;
   email: string;
   createdAt: string;
+}
+
+export interface UserInput {
+  name: string;
+  email: string;
 }
 
 const api = axios.create({
@@ -16,10 +22,21 @@ export const getUsers = async (): Promise<User[]> => {
   return res.data;
 };
 
-export const createUser = async (payload: {
-  name: string;
-  email: string;
-}): Promise<User> => {
+export const getUser = async (id: string): Promise<User> => {
+  const res = await api.get<User>(`/users/${id}`);
+  return res.data;
+};
+
+export const createUser = async (payload: UserInput): Promise<User> => {
   const res = await api.post<User>("/users", payload);
   return res.data;
+};
+
+export const updateUser = async (id: string, payload: UserInput): Promise<User> => {
+  const res = await api.put<User>(`/users/${id}`, payload);
+  return res.data;
+};
+
+export const deleteUser = async (id: string): Promise<void> => {
+  await api.delete(`/users/${id}`);
 };
